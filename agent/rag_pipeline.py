@@ -13,7 +13,7 @@ DOC_PATH = PROJECT_ROOT / 'data' / 'company_handbook.md'
 VECTOR_DIR = PROJECT_ROOT / 'db' / 'chroma.db'
 
 # 1. 全局单例初始化 Embedding model (BGE)
-print('正在记载 BGE 嵌入模型。。。')
+print('正在加载 BGE 嵌入模型。。。')
 embeddings = HuggingFaceEmbeddings(
     model_name= os.getenv('LOCAL_EMBEDDING_MODEL'),
     model_kwargs = {'device': 'cpu'},   # 如果是 英伟达显卡可以填写 cuda，苹果M芯片填写 mps, 其他填写 cpu 或者这个参数都不写
